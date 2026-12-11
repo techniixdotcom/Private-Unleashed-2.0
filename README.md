@@ -238,20 +238,7 @@ all details shown: key, fix, hop, etc.). Then I can calculate all data for Sub-G
 
 https://youtu.be/cXxfYd92_Co?si=Tu-ZKQmLVCKWHZN0
 
-Many of you are asking about the password and truth be told too many people will misuse this for nefarious purposes regardless of any warnings against it. If you are a developer or wish to tinker around with your own equipment you can get in touch and we can discuss and I may just grant you access.
+Many of you are asking about the password and truth be told too many people will misuse this for nefarious purposes regardless of any warnings against it.
 
 Official dev site https://flipper-grabber.dev (no affliation to flipperc0d3r) here you can find a paid license version should you choose the blue pill
 
-![matrix](https://github.com/user-attachments/assets/0f6e332d-ca0e-455a-b776-77add66408a4)
-
-Email: flipperc0d3r@firemail.cc
-
-Session: 05a14d9ab3d95a961896eac192546e91696dcede2ced478dad79dee7cebb907134
-
-Jabber: l0m1s@xmpp.jp
-
-Feel free to donate to the cause
-
-BTC bc1qhkf2ql7hfddttjgyfa6qngldmkhqeryahqm537
-
-XMR 8BB4qcYMtbjADZ6p4bfDvhebm5Mdp7NpN42pRmAGJ36ZeRLayRsuJEuAu9vX7M8LUCXPj3Ekr99dadgafJ2yk1FhSEFoAPL
