@@ -240,5 +240,3 @@ https://youtu.be/cXxfYd92_Co?si=Tu-ZKQmLVCKWHZN0
 
 Many of you are asking about the password and truth be told too many people will misuse this for nefarious purposes regardless of any warnings against it.
 
-Official dev site https://flipper-grabber.dev (no affliation to flipperc0d3r) here you can find a paid license version should you choose the blue pill
-
